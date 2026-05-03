@@ -59,6 +59,7 @@ const App = () => {
           backgroundColor: "white",
           zIndex: 10,
           followSpeed: 1.5,
+          rotate: 45,
         }}
         >
        <RouterProvider router={router}/>

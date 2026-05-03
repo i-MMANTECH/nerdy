@@ -8,7 +8,7 @@ const ProductDisplay = (props) => {
     const { addToCart } = useContext(ShopContext)
     const [mainImage, setMainImage] = useState(product.image)
     return (
-        <div className='grid grid-cols-1 md:grid-cols-2 my-20 md:gap-10 px-6 md:px-0'>
+        <div className='mt-10 grid grid-cols-1 md:grid-cols-2 my-20 md:gap-10 px-6 md:px-0 sm:grid-cols-2 lg:grid-cols-3 gap-10'>
             <div className='flex md:1/2 gap-4'>
                 <div className='flex flex-col gap-4 md:h-[500px]'>
                     <img onClick={() => setMainImage(product.image)} src={product.image} alt="" className='md:h-[163px] h-[75px] md:w-[100px] w-[120px]' />
@@ -23,11 +23,11 @@ const ProductDisplay = (props) => {
             <div className='flex md:1/2 flex-col mt-8 md:mt-0'>
                 <h1 className='text-foreground text-4xl font-bold'>{product.name}</h1>
                 <div className='flex items-center gap-1 text-gray-300 text-lg mt-4'>
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
-                    <Star fill='gray' />
+                    <Star fill='#FACC25' color="#FACC25"/>
+                    <Star fill='#FACC25' color="#FACC25"/>
+                    <Star fill='#FACC25' color="#FACC25"/>
+                    <Star fill='#FACC25' color="#FACC25"/>
+                    <Star fill='gray' color="#FACC25"/>
                     <p>(122)</p>
                 </div>
                 <div className='flex gap-5 font-semibold items-center my-5'>

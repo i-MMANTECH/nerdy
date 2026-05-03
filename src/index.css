@@ -346,3 +346,14 @@
     font-weight: 700;
   }
 }
+
+/* A custom cursor shape - square rotated 45 degrees (diamond) **/
+#mouse-follower,
+#mouse-follower > div, 
+#mouse-follower > div > div {
+  border-radius: 0 !important;
+}
+/* 
+#mouse-follower {
+  transform: rotate(45deg) !important;
+} */
